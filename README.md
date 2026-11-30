@@ -47,7 +47,7 @@ Im Projektstammverzeichnis ausführen:
 mvn clean package
 ```
 
-Das ausführbare JAR inklusive der benötigten Abhängigkeiten wird gemäß der bestehenden Maven-Konfiguration erzeugt:
+Das ausführbare JAR inklusive der benötigten Abhängigkeiten wird gemäß der bestehenden Maven-Konfiguration erzeugt. Der konfigurierte Main-Class-Einstiegspunkt lautet `comunio.nas.dataScraper.comunio.ComunioDataUpdater`:
 
 ```text
 target/comunioNas.jar
